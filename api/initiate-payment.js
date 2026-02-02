@@ -13,8 +13,8 @@ export default async function handler(req, res) {
 
     const PAYHERO_CONFIG = {
       apiUrl: 'https://backend.payhero.co.ke/api/v2/payments',
-      basicAuthToken: 'Basic VEJ6Umw4YklMNGFuUHhjZmhLZ046OHFsZm52QUJ2M1paeXR0RGJPZ1YzTzJvdHI0TERrSE9WYXhUS29hSA==',
-      channelId: 4198,
+      basicAuthToken: 'Basic SXFiZkdkREJuckhDTE1uNXp1YWw6YXVuYU41cVlJTGFwQzNGeXBQN2ZMUWg0ZmladzhqYURVUXc4WWhaVQ==',
+      channelId: 4270,
       provider: 'm-pesa',
       callbackUrl: 'https://samttech.co.ke/callback'
     };
